@@ -1,0 +1,29 @@
+[project]
+name = "chatbot"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "greta andreotti"}
+]
+requires-python = ">=3.10"
+dependencies = [
+    "requests (>=2.32.5,<3.0.0)",
+    "dotenv (>=0.9.9,<0.10.0)",
+    "langchain (>=1.2.10,<2.0.0)",
+    "langchain-openai (>=1.1.10,<2.0.0)",
+    "jupyter (>=1.1.1,<2.0.0)",
+    "langchain-google-genai (>=4.2.1,<5.0.0)",
+    "langchain-ollama (>=1.0.1,<2.0.0)",
+    "langchain-community (>=0.4.1,<0.5.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.10,<4.0.0"
